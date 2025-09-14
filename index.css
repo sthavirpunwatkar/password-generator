@@ -1,0 +1,123 @@
+body {
+    background-color: #1e293b; /* Dark background like your image */
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color:white;
+    padding-left: 45px;
+    font-family: karla;
+    
+    
+    
+}
+
+.title {
+      font-size: 48px;      /* Adjust size */
+      font-weight: bolder;     /* Bold */
+    
+      
+}
+
+.title .white {
+      color: white;
+}
+
+.title .green {
+      color: #22c55e; /* Tailwind’s green-500 */
+}
+
+h2{
+    margin: 0;
+    font-weight: lighter;
+    color: grey;
+    
+}
+
+button{
+    /* Button */
+
+    /* Auto layout */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 9px 17px 9px 15px;
+    gap: 12px;
+
+    color: white;
+    
+    position: absolute;
+    width: 191px;
+    height: 42px;
+    left: 52px;
+    top: 284px;
+
+    background: #10B981;
+    /* shadow/sm */
+    box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+    border-radius: 6px;
+
+}
+
+/* Line 17 */
+.divider{
+    position: absolute;
+    width: 100vh;
+    height: 0px;
+    left: 52px;
+    top: 361px;
+
+    border: 1px solid #2F3E53;
+}
+
+
+
+.container {
+      display: flex;
+      gap: 20px; /* space between boxes */
+      color: #55F991;
+      padding-top: 1.5em;
+      
+}
+
+.box1 {
+    position: absolute;
+    width: 211px;
+    height: 39px;
+    left: 52px;
+    top: 396px;
+    background: #273549;
+    border-radius: 6px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 32px;
+    text-align: center;
+    color: #55F991;
+}
+.box2{
+    
+
+    position: absolute;
+    width: 211px;
+    height: 39px;
+    left: 287px;
+    top: 396px;
+    background: #273549;
+    border-radius: 6px;
+    
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 32px;
+    text-align: center;
+}
+
+
+
+
+
+
+
